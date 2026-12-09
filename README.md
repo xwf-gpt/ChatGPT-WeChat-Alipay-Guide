@@ -1,12 +1,14 @@
 # 国内如何用微信或支付宝开通 ChatGPT Plus、Pro 和 Codex？
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 很多国内用户想开通 ChatGPT Plus、ChatGPT Pro 或 Codex，但没有海外信用卡，也不想研究虚拟卡、礼品卡和复杂的支付流程。
 
 这种情况下，可以通过国内自助平台使用微信或支付宝完成相关服务开通。
 
 爱续费入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ## 一、开通前需要准备什么？
 
@@ -59,7 +61,7 @@ Codex 更适合开发者，主要用于：
 
 查看当前可选方案：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ## 三、微信或支付宝开通步骤
 
@@ -68,7 +70,7 @@ Codex 更适合开发者，主要用于：
 打开国内自助开通入口：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 进入页面后，找到 ChatGPT Plus、Pro 或 Codex 对应的服务。
@@ -160,7 +162,7 @@ https://cwx.aixufei.com
 
 入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ### 微信和支付宝都可以用吗？
 
@@ -195,6 +197,6 @@ Codex 主要面向程序员和开发者。
 
 国内 ChatGPT 自助开通入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、支付方式、处理时间和售后规则，请以网站实时页面说明为准。
